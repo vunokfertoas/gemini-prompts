@@ -1,45 +1,49 @@
 <p align="center">
-  <a href="https://vunokfertoas.github.io/medusa/"><img src="https://github.com/vunokfertoas/medusa/raw/main/docs/assets/banner.svg" alt="Medusa" width="100%"></a>
+  <a href="https://vunokfertoas.github.io/gemini-prompts/"><img src="docs/assets/banner.svg" alt="Gemini提示词" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://vunokfertoas.github.io/medusa/"><b>⬆ Essential Tutorial Docs</b></a></p>
+<p align="center"><a href="https://vunokfertoas.github.io/gemini-prompts/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
 <div align="center">
 
-# Medusa
+# Gemini提示词
 
-**Flexible headless commerce platform for developers and agents**
+**Prompt and skill pack for Gemini video and code generation**
 
-🔥 **The strongest medusa** — 100% self-tested · always-latest releases + free beta channel
+🔥 **Gemini提示词** — self-tested · always-latest releases + free beta
 
-[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/vunokfertoas/medusa/releases)
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/vunokfertoas/gemini-prompts/releases)
 [![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-medusa-7c3aed?style=flat-square)](https://github.com/vunokfertoas/medusa)
+[![keyword](https://img.shields.io/badge/keyword-gemini-prompts-7c3aed?style=flat-square)](https://github.com/vunokfertoas/gemini-prompts)
 [![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
 
 </div>
 
 ---
 
-## What it is
+## 它是什么
 
+Prompt and skill pack for Gemini video and code generation — Gemini提示词 工具。Video/code prompt templates；Works with Gemini + Claude + GPT；Skill library format。
 
-To build bespoke digital storefronts and machine-operable retail backends without rigid SaaS lock-in, engineering teams adopt medusa as an API-first transactional foundation. Composable domain modules govern multi-region catalogs, cart calculations, inventory ledgers, and payment orchestration independently. Event-driven workflows and typed TypeScript hooks further connect medusa smoothly to custom frontends, ERP synchronizers, and autonomous fulfillment assistants.
+- Video/code prompt templates
+- Works with Gemini + Claude + GPT
+- Skill library format
+- Copy-ready prompts
 
-## Quick start
+## 快速开始
 
 ```bash
-git clone https://github.com/vunokfertoas/medusa
-cd medusa
-python -m medusa info
+git clone https://github.com/vunokfertoas/gemini-prompts
+cd gemini-prompts
+python -m gemini_prompts list
 ```
 
-## FAQ
+## 常见问题
 
-**What is medusa?** — Flexible headless commerce platform for developers and agents
-**Is it self-hosted?** — Yes — it runs on your machine.
-**Is there a free beta?** — Yes — in the Telegram group.
+**Gemini提示词 是什么？** — Prompt and skill pack for Gemini video and code generation
+**本地运行吗？** — 是，全部本地。
+**有免费内测吗？** — 有，在 Telegram 群。
 
-## License
+## 许可
 
 MIT
