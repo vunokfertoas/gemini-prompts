@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vunokfertoas.github.io/gemini-prompts/sitemap.xml
