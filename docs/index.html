@@ -1,23 +1,26 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8">
-<title>Gemini提示词 — Prompt and skill pack for Gemini video and code generation</title>
-<meta name="description" content="Gemini提示词：Prompt and skill pack for Gemini video and code generation。Video/code prompt templates；Works with Gemini + Claude + GPT。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini提示词 — Gemini 视频/代码生成提示词技能包（gemini-prompts）</title>
+<meta name="description" content="Gemini提示词（gemini-prompts）：面向 Gemini 的视频与代码生成提示词技能包——参考视频逆向取证、分镜拆解、双语提示词蓝图、纯代码 1080p60 动画导演 SOP，7 篇指南 + 零依赖分析脚本。">
 <link rel="canonical" href="https://vunokfertoas.github.io/gemini-prompts/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="Gemini提示词 — Prompt and skill pack for Gemini video and code generation">
-<meta property="og:description" content="Gemini提示词：Prompt and skill pack for Gemini video and code generation">
+<meta property="og:title" content="Gemini提示词 — gemini-prompts">
+<meta property="og:description" content="Gemini提示词：Gemini 视频 / 代码生成提示词技能包">
 <meta property="og:url" content="https://vunokfertoas.github.io/gemini-prompts/">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"gemini-prompts","description":"Prompt and skill pack for Gemini video and code generation","applicationCategory":"DeveloperApplication","keywords":"Gemini提示词","url":"https://vunokfertoas.github.io/gemini-prompts/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"gemini-prompts","description":"Gemini prompts and skill pack for video and code generation","applicationCategory":"DeveloperApplication","keywords":"Gemini提示词, gemini prompts","url":"https://vunokfertoas.github.io/gemini-prompts/"}</script>
 <style>body{margin:0;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#0d1117;color:#e6edf3}header{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #30363d}.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1f6feb;color:#fff;font-size:12px;text-decoration:none;margin-left:6px}main{max-width:920px;margin:0 auto;padding:36px 20px}h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px;border-bottom:1px solid #30363d;padding-bottom:6px}code,pre{background:#161b22;border-radius:6px}pre{padding:14px;overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px}footer{border-top:1px solid #30363d;padding:20px;text-align:center;color:#8b949e;font-size:12px}a{color:#58a6ff}</style></head><body>
 <header><b>gemini-prompts</b><span><a class="pill" href="https://t.me/DHSpojia">Group DHSpojia</a><a class="pill" href="https://t.me/YYshentou">Channel YYshentou</a><a href="https://t.me/yyexe" aria-label="Telegram @yyexe">✈</a> <a href="#" title="Discord: yyexee (click to copy)" onclick="navigator.clipboard.writeText('yyexee');return false">🎮</a></span></header>
 <main>
-<h1>Gemini提示词</h1><p><b>Prompt and skill pack for Gemini video and code generation</b></p>
-<p>🔥 Gemini提示词 — self-tested · always-latest releases + free beta channel</p>
+<h1>Gemini提示词 · gemini-prompts</h1>
+<p><b>Gemini 视频 / 代码生成提示词技能包 — 7 篇实战指南 + 零依赖分析脚本 + 6 语种报告</b></p>
 <h2>What it does</h2>
-<div class="cards"><div class="card">Video/code prompt templates</div><div class="card">Works with Gemini + Claude + GPT</div><div class="card">Skill library format</div><div class="card">Copy-ready prompts</div></div>
+<div class="cards"><div class="card">参考视频逐镜拆解 / 逆向取证 / 提示词反推</div><div class="card">3 级省 Token 拆片档案规范 DOSSIER.md</div><div class="card">双语提示词蓝图 + 纯代码 1080p60 导演 SOP</div><div class="card">8 赛道开源视频生态离线索引 + GitHub 实时检索</div></div>
 <h2>Quick start</h2><pre><code>git clone https://github.com/vunokfertoas/gemini-prompts
 cd gemini-prompts
-python -m gemini_prompts list</code></pre>
-<h2>FAQ</h2><details><summary>Gemini提示词 是什么？</summary><p>Prompt and skill pack for Gemini video and code generation</p></details><details><summary>本地运行吗？</summary><p>是，全部本地运行。</p></details><details><summary>有免费内测吗？</summary><p>有，在 Telegram 群。</p></details>
+python3 scripts/video_analyzer.py analyze ref.mp4 -o out/ref --lang zh-CN
+python3 scripts/video_analyzer.py digest out/ref --lang en
+python3 scripts/skill_finder.py --stats --lang zh-CN</code></pre>
+<h2>FAQ</h2><details open><summary>Gemini提示词 是什么？</summary><p>面向 Gemini（兼容 Claude/GPT/Codex 等）的视频与代码生成提示词技能包。</p></details><details open><summary>需要装依赖吗？</summary><p>脚本只用 Python 标准库，外部只需 ffmpeg / ffprobe。</p></details>
 <h2 id="community">Community</h2><p><a href="https://t.me/DHSpojia">Group DHSpojia</a> · <a href="https://t.me/YYshentou">Channel YYshentou</a> · <a href="https://t.me/yyexe">Telegram @yyexe</a> · Discord: yyexee</p>
-</main><footer>Educational use only.</footer></body></html>
+</main><footer>MIT · Adapted from a public MIT project, see NOTICE.</footer></body></html>

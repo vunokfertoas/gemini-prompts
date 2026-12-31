@@ -1,0 +1,8 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/zhenbai123/GPT-code-video-skills (MIT License)
+- Changes: renamed project identifiers to gemini-prompts, replaced repository / documentation links,
+  rewrote README, replaced the landing page, removed upstream plans and CI files.
+- Upstream LICENSE is retained.
